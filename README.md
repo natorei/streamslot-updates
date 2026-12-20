@@ -1,2 +1,21 @@
-# streamslot-updates
-StreamSlot | Windows x64 配布・自動更新用。初めての方は Releases の StreamSlot.exe を開いてください。利用には個別ライセンスが必要です。
+# StreamSlot ｜ Windows 64ビット版
+
+**[最新版の StreamSlot.exe をダウンロード](https://github.com/natorei/streamslot-updates/releases/latest/download/StreamSlot.exe)**
+
+初回に必要なファイルはこの1つです。GitHubアカウントは不要です。アプリの利用には配布者が発行した個別ライセンスキーとインターネット接続が必要です。
+
+## 初めて使うとき
+
+1. ダウンロードした `StreamSlot.exe` を保存し、いつも使うWindowsユーザーで開きます。
+2. 配布者から受け取ったキーを入力します。最初にログインした環境に登録されます。
+3. 自動ログインを使う場合は「このPCで次回から自動ログイン」をオンにします。「ログアウト」を押すと保存した認証情報が消えます。
+
+PCを変更するときやキーを紛失したときは、配布者に再発行を依頼してください。ライセンスキーやSTEの接続URLを公開しないでください。
+
+## 自動更新
+
+「ソフトを終了」を押し、同じ起動ファイルを開くと、GitHub Releasesの最新版を確認します。更新があるときは署名とファイルの内容を検証してから新しい版に切り替わります。配信中に自動で再起動することはありません。バージョンと更新結果はアプリ内の「使い方」で確認できます。
+
+旧Discord版から移行する場合は、旧版を終了してから新版を一度ダウンロードしてください。旧版の起動ファイルと同じ場所に置いて開き、設定の引き継ぎを確認されたら「はい」を選びます。
+
+[リリース一覧](https://github.com/natorei/streamslot-updates/releases)にある `StreamSlot-win-x64.zip` と `StreamSlot-update.json` はアプリが自動で取得します。
